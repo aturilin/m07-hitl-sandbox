@@ -41,3 +41,5 @@ claude /video-hosting-publish
 ## Креденшалы
 
 `.env` (см. файл): `VH_TOKEN`, `SHEET_ID`, `VH_API_BASE`. Токен выдаёт UI видеохостинга на `http://localhost:5173/video-hosting`.
+
+Никаких API-ключей: Whisper локальный (`openai-whisper` через pip), интеллект — сам Claude Code.
