@@ -1,0 +1,6 @@
+.venv/
+.env
+inputs/videos/*.mp4
+out/
+__pycache__/
+*.pyc
